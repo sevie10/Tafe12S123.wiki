@@ -1,6 +1,6 @@
 Welcome to the Tafe12S123 wiki!
 
-*The Tafe12S123 is a repository set up by Eshmael and Jacob to demonstrate:
+The Tafe12S123 is a repository set up by Eshmael and Jacob to demonstrate:
 1. Team development. Define roles and responsibilities of team members.
 2. Encourage the collaborative communication between development members.
 3. Document the artefacts uses. Setup project official site and wiki.
