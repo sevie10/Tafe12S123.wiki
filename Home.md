@@ -7,4 +7,4 @@ The Tafe12S123 is a repository set up by Eshmael and Jacob to demonstrate:
 4. Parallel development and deliver release.
 5. Creating software patches from previous release.
 
-*The Tafe12S123 was originated  by Eshmael. Subsequently, Jacob was invited as a collaborator so that multiple users are developing codes at the same time.
+The Tafe12S123 was originated  by Eshmael. Subsequently, Jacob was invited as a collaborator so that multiple users are developing codes at the same time.
