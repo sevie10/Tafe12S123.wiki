@@ -1,1 +1,1 @@
-This function is added so that the program can create new terms, update existing terms and delete terms in the table
+This function is added by Eshmael Sevilla so that the program can create new terms, update existing terms and delete terms in the table
