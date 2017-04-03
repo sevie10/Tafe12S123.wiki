@@ -1,1 +1,1 @@
-Describe the feature in this page and establish the link to this page from the project title page
+This function is added by Jacob Thiele so that the program can create new states, update existing states and delete states in the table
