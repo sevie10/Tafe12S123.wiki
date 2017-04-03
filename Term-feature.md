@@ -1,1 +1,1 @@
-Describe the feature in this page and establish link to this page from the project title page
+This function is added so that the program can create new terms, update existing terms and delete terms in the table
